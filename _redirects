@@ -1,0 +1,5 @@
+# Cloudflare Pages: the app is a single page with real paths, so every path
+# that is not a file has to be answered with index.html or a deep link 404s
+# on a cold load (SPEC-WEB.md §6). The local server does the same thing in
+# server/index.js; this is the hosted half of it.
+/*  /index.html  200
